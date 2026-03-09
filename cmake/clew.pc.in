@@ -1,0 +1,17 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${exec_prefix}/include
+
+Name: clew
+Description: OpenCL Extension Wrangler Library
+Version: @PROJECT_VERSION@
+
+Requires:
+Requires.private:
+
+Libs: -L${libdir} -lclew
+Libs.private:
+
+Cflags: -I${includedir}
+Cflags.private:
